@@ -1,0 +1,28 @@
+PODS:
+  - Alamofire (5.6.1)
+  - IQKeyboardManagerSwift (6.5.10)
+  - KWVerificationCodeView (0.4.0)
+  - SwiftyGif (5.4.3)
+
+DEPENDENCIES:
+  - Alamofire
+  - IQKeyboardManagerSwift
+  - KWVerificationCodeView
+  - SwiftyGif
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - IQKeyboardManagerSwift
+    - KWVerificationCodeView
+    - SwiftyGif
+
+SPEC CHECKSUMS:
+  Alamofire: 87bd8c952f9a4454320fce00d9cc3de57bcadaf5
+  IQKeyboardManagerSwift: 52962c76ab33532f15ad9f3ff4e5715eda5335bb
+  KWVerificationCodeView: 92cca6ad028546d3232fa75cda3a40d00109a1a2
+  SwiftyGif: 6c3eafd0ce693cad58bb63d2b2fb9bacb8552780
+
+PODFILE CHECKSUM: 7e73689854db395af3b8d7caf7787ed4b0c4defb
+
+COCOAPODS: 1.11.3
